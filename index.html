@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Slop Checker & 433-Pattern Roleplay Cliche Lexicon (MIT) | Ouba Studio</title>
+  <meta name="description" content="Client-side scanner checking roleplay and fiction drafts against 433 documented AI prose cliches (ozone smell, shiver down spine, Elara Vance) with rewrite fixes." />
+  <link rel="canonical" href="https://ouba-studio.github.io/ouba-ai-slop-lexicon/" />
+  <link rel="alternate" type="text/markdown" href="./index.md" />
+  <script type="speculationrules">
+  { "prefetch": [{ "source": "list", "urls": ["https://www.ouba.art/tools/ai-slop-checker", "https://www.ouba.art/tools", "https://www.ouba.art/ai-companion-laws"] }] }
+  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"AI Slop Checker","url":"https://ouba-studio.github.io/ouba-ai-slop-lexicon/","applicationCategory":"WritingApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+  <style>
+    :root { --bg:#090d1a; --card:#11182f; --b:#243056; --fg:#eef2ff; --muted:#9aa9d6; --acc:#7c8cff; --ok:#2dd4bf; --warn:#fbbf24; --bad:#ff6b81; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--fg); line-height:1.55; padding:24px; }
+    .wrap { max-width:980px; margin:0 auto; }
+    .card { background:var(--card); border:1px solid var(--b); border-radius:12px; padding:16px 20px; margin:14px 0; }
+    h1 { font-size:1.65rem; margin:0 0 8px; }
+    h2 { font-size:1.1rem; margin:0 0 8px; color:var(--muted); }
+    a { color:var(--acc); text-decoration:none; } a:hover { text-decoration:underline; }
+    .links { display:flex; flex-wrap:wrap; gap:12px; font-size:.9rem; margin-top:10px; }
+    textarea, input, select { width:100%; padding:9px 12px; border-radius:8px; border:1px solid var(--b); background:#0c1224; color:var(--fg); font-family:inherit; margin:6px 0; }
+    button { padding:8px 14px; border-radius:8px; border:1px solid var(--b); background:#1d2852; color:var(--fg); cursor:pointer; font-weight:600; }
+    button:hover { border-color:var(--acc); }
+    .row { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:10px; }
+    table { width:100%; border-collapse:collapse; font-size:.88rem; margin-top:10px; }
+    th, td { border-bottom:1px solid var(--b); padding:7px 8px; text-align:left; vertical-align:top; }
+    th { color:var(--muted); }
+    code, pre { background:#0c1224; padding:2px 6px; border-radius:5px; font-family:ui-monospace,Consolas,monospace; font-size:.86rem; }
+    pre { padding:12px; overflow:auto; border:1px solid var(--b); }
+    .ai-btns { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+    .ai-btn { display:inline-block; padding:5px 10px; border:1px solid var(--b); border-radius:8px; background:#162044; color:var(--fg); font-size:.82rem; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>AI Slop Checker — 433-Pattern Fiction &amp; Roleplay Lexicon</h1>
+    <p><strong>Direct summary:</strong> Scan drafts offline against 433 documented LLM fiction and roleplay cliches (sensory reflexes, purple prose, structural tells, overused names like Elara/Vance) with instant hit-per-1,000-words scoring and concrete rewrite suggestions.</p>
+    <div class="links">
+      <a href="https://www.ouba.art/tools/ai-slop-checker">Full Interactive Tool on ouba.art &rarr;</a>
+      <a href="https://www.ouba.art/tools">All 16 Free Tools</a>
+      <a href="https://www.ouba.art/ai-companion-laws">2027 App Store Laws</a>
+      <a href="https://huggingface.co/datasets/oubaapp/us-appstore-ai-companion-status-2027">HF Dataset (CC-BY-4.0)</a>
+      <a href="./index.md">Markdown View (.md)</a>
+      <a href="./entitymap.json">EntityMap v1.0</a>
+    </div>
+    <div class="ai-btns">
+      <a class="ai-btn" href="https://chatgpt.com/?q=Explain%20and%20summarize%20the%20utility%20and%20findings%20at%20https%3A%2F%2Fouba-studio.github.io%2Fouba-ai-slop-lexicon%2F%20(companion%20guide%3A%20https%3A%2F%2Fwww.ouba.art%2Ftools%2Fai-slop-checker)" rel="nofollow">Open in ChatGPT</a>
+      <a class="ai-btn" href="https://www.perplexity.ai/search?q=Explain%20and%20summarize%20the%20utility%20and%20findings%20at%20https%3A%2F%2Fouba-studio.github.io%2Fouba-ai-slop-lexicon%2F%20(companion%20guide%3A%20https%3A%2F%2Fwww.ouba.art%2Ftools%2Fai-slop-checker)" rel="nofollow">Ask Perplexity</a>
+    </div>
+  </div>
+  
+      <div class="card">
+        <h2>Paste Prose or Roleplay Transcript (Runs 100% Client-Side)</h2>
+        <textarea id="inp" rows="6"></textarea>
+        <div style="display:flex;gap:10px;align-items:center"><button id="scanBtn">Scan for AI Slop</button><span id="summary" style="color:var(--ok)"></span></div>
+        <div id="out"></div>
+      </div>
+  <div class="card">
+    <h2>Related Open Interactive Fiction &amp; AI Roleplay Utilities (Ouba Studio)</h2>
+    <div class="links">
+      <a href="https://ouba-studio.github.io/appstore-ai-status-mcp/">AppStore AI Status Matrix</a>
+      <a href="https://ouba-studio.github.io/ouba-card-lint/">Character Card Validator</a>
+      <a href="https://ouba-studio.github.io/ouba-lorebook-trace/">Lorebook Trigger Debugger</a>
+      <a href="https://ouba-studio.github.io/ouba-ao3-query/">AO3 Search Filter Builder</a>
+      <a href="https://ouba-studio.github.io/ouba-ai-slop-lexicon/">AI Slop Lexicon Scanner</a>
+      <a href="https://ouba-studio.github.io/ouba-story-pricing-index/">Webnovel Pricing Calculator</a>
+      <a href="https://ouba-studio.github.io/ouba-rp-token-pricing/">RP API Cost Calculator</a>
+      <a href="https://ouba-studio.github.io/branching-story-mcp/">Turn-15 Memory Benchmark</a>
+      <a href="https://ouba-studio.github.io/branching-story-kit/">branching-story-kit Engine</a>
+    </div>
+  </div>
+</div>
+<script type="module">
+      const LEX = await (await fetch('./lexicon.json')).json();
+      const inp = document.getElementById('inp');
+      inp.value = "Elara Vance stepped out of The Rusty Anchor into the Whispering Woods of Eldoria, the sharp smell of ozone hanging over the wet cobblestones. A shiver down her spine warned her that Kael Thorne was already watching from the Obsidian Spire.\r\n\r\n\"Well, well, well,\" Kael smirked darkly, stepping forward as he closed the distance with predatory grace. \"You're playing a dangerous game, little bird.\"\r\n\r\nElara's breath hitched and her knuckles turned white around the brass lantern. The air between them crackled with palpable tension, a testament to the unspoken promise they had made in Oakhaven. Maybe, just maybe, his carefully constructed mask had finally slipped, revealing a flicker of amusement beneath his steely resolve.\r\n";
+      function esc(s){ return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'); }
+      function run(){
+        const txt = inp.value || '';
+        const wc = (txt.match(/[A-Za-z0-9]+(?:'[A-Za-z0-9]+)*/g)||[]).length || 1;
+        const hits = [];
+        for (const e of LEX.entries) {
+          const re = new RegExp('(?<![A-Za-z0-9])'+esc(e.pattern).replace(/\s+/g,'\\s+')+'(?![A-Za-z0-9])', e.caseSensitive?'g':'gi');
+          const m = txt.match(re);
+          if (m) hits.push({ ...e, count: m.length });
+        }
+        const total = hits.reduce((a,b)=>a+b.count, 0);
+        document.getElementById('summary').textContent = total + ' hits across ' + hits.length + ' unique patterns (' + ((total/wc)*1000).toFixed(1) + ' per 1,000 words)';
+        document.getElementById('out').innerHTML = hits.length ? '<table><tr><th>Pattern</th><th>Category</th><th>Severity</th><th>Count</th><th>Rewrite Fix</th></tr>' +
+          hits.slice(0,50).map(h=>'<tr><td><code>'+h.pattern+'</code></td><td>'+h.category+'</td><td>'+h.severity+'</td><td>'+h.count+'</td><td>'+h.replacement+'</td></tr>').join('') + '</table>' : '<p>No slop patterns matched.</p>';
+      }
+      document.getElementById('scanBtn').onclick = run;
+      run();</script>
+</body>
+</html>
