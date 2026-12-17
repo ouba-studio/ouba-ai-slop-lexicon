@@ -1,0 +1,4962 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "license": "MIT",
+  "maintainer": "Ouba Studio",
+  "homepage": "https://www.ouba.art/tools/ai-slop-checker",
+  "totalEntries": 433,
+  "categories": {
+    "sensory_cliches": "Overused bodily reflexes, scent pairings, and lighting/eye-color cliches.",
+    "purple_prose_phrases": "Melodramatic abstract nouns and stock AI metaphor templates.",
+    "structural_tells": "Essay-voice transitions, distancing filters, and LLM rhetorical crutches.",
+    "rp_dialogue_tics": "Stock AI roleplay banter lines, nicknames, and repetitive blocking beats.",
+    "overused_first_names": "Character first names heavily over-sampled by modern LLMs.",
+    "overused_surnames_and_places": "Default LLM surnames, fantasy kingdoms, and stock tavern/town names."
+  },
+  "entries": [
+    {
+      "id": "slop-0001",
+      "pattern": "smell of ozone",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Use a specific scent tied to the room or weather (wet asphalt, hot wiring, burnt sugar)."
+    },
+    {
+      "id": "slop-0002",
+      "pattern": "ozone",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "dark",
+        "romance"
+      ],
+      "replacement": "Replace with a concrete odor from the scene rather than generic magic/lightning air."
+    },
+    {
+      "id": "slop-0003",
+      "pattern": "shiver down her spine",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show a concrete physical reaction (shoulders tensing, stepping back, fingers curling)."
+    },
+    {
+      "id": "slop-0004",
+      "pattern": "shiver down his spine",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show a concrete physical reaction instead of the spine-shiver reflex."
+    },
+    {
+      "id": "slop-0005",
+      "pattern": "shiver down my spine",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Describe the exact muscle tension or breath shift."
+    },
+    {
+      "id": "slop-0006",
+      "pattern": "shiver down their spine",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Describe a specific body cue tied to the character."
+    },
+    {
+      "id": "slop-0007",
+      "pattern": "chill ran down",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Replace with a concrete temperature or posture shift."
+    },
+    {
+      "id": "slop-0008",
+      "pattern": "breath hitched",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Describe what the character stops doing mid-motion or mid-sentence."
+    },
+    {
+      "id": "slop-0009",
+      "pattern": "breath caught in her throat",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "all"
+      ],
+      "replacement": "Cut the throat-breath trope and show the pause through action or dialogue."
+    },
+    {
+      "id": "slop-0010",
+      "pattern": "breath caught in his throat",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "all"
+      ],
+      "replacement": "Show the hesitation through a cut-off line or stillness."
+    },
+    {
+      "id": "slop-0011",
+      "pattern": "breath he did not know he was holding",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show relief directly without the self-unaware exhale formula."
+    },
+    {
+      "id": "slop-0012",
+      "pattern": "breath she did not know she was holding",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show relief directly without the self-unaware exhale formula."
+    },
+    {
+      "id": "slop-0013",
+      "pattern": "breath he didn't know he was holding",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Replace with a plain physical exhale or loosened grip."
+    },
+    {
+      "id": "slop-0014",
+      "pattern": "breath she didn't know she was holding",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Replace with a plain physical exhale or loosened grip."
+    },
+    {
+      "id": "slop-0015",
+      "pattern": "knuckles turned white",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Name what they are gripping and how it bends, creaks, or bruises their palm."
+    },
+    {
+      "id": "slop-0016",
+      "pattern": "knuckles turning white",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show tension through the object they hold or break."
+    },
+    {
+      "id": "slop-0017",
+      "pattern": "white-knuckled",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Use a more grounded verb describing the grip."
+    },
+    {
+      "id": "slop-0018",
+      "pattern": "jaw clenched",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Vary stress cues across posture, voice pitch, or hand movement."
+    },
+    {
+      "id": "slop-0019",
+      "pattern": "jaw ticked",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Replace the ticking jaw cliche with a sharper verbal or physical tell."
+    },
+    {
+      "id": "slop-0020",
+      "pattern": "muscle feathered in his jaw",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Use a fresh character-specific tell."
+    },
+    {
+      "id": "slop-0021",
+      "pattern": "eyes darkened",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Show expression change via gaze focus, brow, or stillness instead of color-shifting irises."
+    },
+    {
+      "id": "slop-0022",
+      "pattern": "eyes flashed with",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Let dialogue or micro-action convey the emotion without flashing eyes."
+    },
+    {
+      "id": "slop-0023",
+      "pattern": "pupils blown wide",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Show desire or shock through pacing and touch rather than pupil dilation."
+    },
+    {
+      "id": "slop-0024",
+      "pattern": "gaze bore into",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Describe where they are looking and how long they hold it."
+    },
+    {
+      "id": "slop-0025",
+      "pattern": "piercing gaze",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Specify what makes their look uncomfortable or sharp."
+    },
+    {
+      "id": "slop-0026",
+      "pattern": "smoldering gaze",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Replace with specific eye contact and subtext."
+    },
+    {
+      "id": "slop-0027",
+      "pattern": "pools of liquid gold",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Describe eye color plainly without liquid-metal metaphors."
+    },
+    {
+      "id": "slop-0028",
+      "pattern": "storm-gray eyes",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Use plain color + expression instead of weather-eye compounds."
+    },
+    {
+      "id": "slop-0029",
+      "pattern": "emerald orbs",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Write \"green eyes\" and never call eyes orbs."
+    },
+    {
+      "id": "slop-0030",
+      "pattern": "sapphire orbs",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Write \"blue eyes\" and avoid \"orbs\"."
+    },
+    {
+      "id": "slop-0031",
+      "pattern": "crimson orbs",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Write \"red eyes\" plainly."
+    },
+    {
+      "id": "slop-0032",
+      "pattern": "electricity coursed",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Describe heat, weight, or pulse in ordinary physical terms."
+    },
+    {
+      "id": "slop-0033",
+      "pattern": "jolt of electricity",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Show sudden physical awareness without voltage cliches."
+    },
+    {
+      "id": "slop-0034",
+      "pattern": "sparks flew",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Ground chemistry in timing, banter, and proximity."
+    },
+    {
+      "id": "slop-0035",
+      "pattern": "copper and rain",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Pick one concrete smell from the environment instead of paired poetic nouns."
+    },
+    {
+      "id": "slop-0036",
+      "pattern": "mint and cedar",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Choose an unexpected, character-specific scent (soap, motor oil, cardamom)."
+    },
+    {
+      "id": "slop-0037",
+      "pattern": "pine and sandalwood",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Swap default alpha-male cologne notes for something grounded in their job or habit."
+    },
+    {
+      "id": "slop-0038",
+      "pattern": "smoke and whiskey",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Replace stock noir scent pairing with an ordinary sensory detail."
+    },
+    {
+      "id": "slop-0039",
+      "pattern": "leather and rain",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Use a single concrete environmental detail."
+    },
+    {
+      "id": "slop-0040",
+      "pattern": "cinnamon and vanilla",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "cozy",
+        "romance"
+      ],
+      "replacement": "Name the specific baked item or drink instead."
+    },
+    {
+      "id": "slop-0041",
+      "pattern": "velvet voice",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Describe tone via cadence, volume, or accent."
+    },
+    {
+      "id": "slop-0042",
+      "pattern": "voice like gravel",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Use plain vocal cues (raspy, low, tired)."
+    },
+    {
+      "id": "slop-0043",
+      "pattern": "husky whisper",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Write the whispered line so its intimacy carries itself."
+    },
+    {
+      "id": "slop-0044",
+      "pattern": "breath hot against",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Vary proximity cues beyond hot breath on skin."
+    },
+    {
+      "id": "slop-0045",
+      "pattern": "heart hammered against",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show panic or excitement through rushed speech or unsteady hands."
+    },
+    {
+      "id": "slop-0046",
+      "pattern": "pulse hammered in",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Replace hammering pulses with concrete action."
+    },
+    {
+      "id": "slop-0047",
+      "pattern": "blood ran cold",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Show dread through hesitation or sensory focus."
+    },
+    {
+      "id": "slop-0048",
+      "pattern": "blood boiled",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show anger through concrete behavior."
+    },
+    {
+      "id": "slop-0049",
+      "pattern": "stomach dropped",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Describe the moment of realization without stock gut verbs."
+    },
+    {
+      "id": "slop-0050",
+      "pattern": "butterflies in her stomach",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "cozy"
+      ],
+      "replacement": "Use a character-specific nervous habit instead."
+    },
+    {
+      "id": "slop-0051",
+      "pattern": "air crackled with",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show tension through silence, interruptions, or posture."
+    },
+    {
+      "id": "slop-0052",
+      "pattern": "thick with unspoken",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Name what is actually being avoided in conversation."
+    },
+    {
+      "id": "slop-0053",
+      "pattern": "deafening silence",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Name the small background noise that becomes audible instead."
+    },
+    {
+      "id": "slop-0054",
+      "pattern": "shattered the silence",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "State the sound plainly (a chair scraped, a glass cracked)."
+    },
+    {
+      "id": "slop-0055",
+      "pattern": "silence stretched",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Anchor the pause in a small physical detail (a kettle clicking off)."
+    },
+    {
+      "id": "slop-0056",
+      "pattern": "shadows danced",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Describe the actual light source and how it moves."
+    },
+    {
+      "id": "slop-0057",
+      "pattern": "danced across the walls",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Use a literal verb (flickered, swept, tilted)."
+    },
+    {
+      "id": "slop-0058",
+      "pattern": "moonlight spilled",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Describe what the moonlight illuminates plainly."
+    },
+    {
+      "id": "slop-0059",
+      "pattern": "bathed in silver light",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Show the stark contrast or visibility directly."
+    },
+    {
+      "id": "slop-0060",
+      "pattern": "golden hues",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Name the actual color on a specific surface."
+    },
+    {
+      "id": "slop-0061",
+      "pattern": "crimson hues",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Name the object and plain color."
+    },
+    {
+      "id": "slop-0062",
+      "pattern": "moth to a flame",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Show why the character cannot stay away via specific stakes."
+    },
+    {
+      "id": "slop-0063",
+      "pattern": "predator and prey",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Demonstrate power asymmetry through choices and leverage."
+    },
+    {
+      "id": "slop-0064",
+      "pattern": "claimed her lips",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Write direct, un-cliche physical choreography."
+    },
+    {
+      "id": "slop-0065",
+      "pattern": "bruised her lips",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Use specific, natural movement verbs."
+    },
+    {
+      "id": "slop-0066",
+      "pattern": "kissed her senseless",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Show the disorientation through sensory specifics."
+    },
+    {
+      "id": "slop-0067",
+      "pattern": "tasted of sin",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Avoid abstract flavors like sin or secrets."
+    },
+    {
+      "id": "slop-0068",
+      "pattern": "tasted of secrets",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Use literal taste or cut the metaphor."
+    },
+    {
+      "id": "slop-0069",
+      "pattern": "world melted away",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Show narrow focus on one detail instead of erasing the room."
+    },
+    {
+      "id": "slop-0070",
+      "pattern": "time seemed to stand still",
+      "category": "sensory_cliches",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Slow the pacing with micro-beats rather than announcing it."
+    },
+    {
+      "id": "slop-0071",
+      "pattern": "ears ringing",
+      "category": "sensory_cliches",
+      "severity": 1,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Keep only when earned by an actual loud impact."
+    },
+    {
+      "id": "slop-0072",
+      "pattern": "cold sweat",
+      "category": "sensory_cliches",
+      "severity": 1,
+      "caseSensitive": false,
+      "genres": [
+        "dark"
+      ],
+      "replacement": "Pair with a distinct physical symptom or cut."
+    },
+    {
+      "id": "slop-0073",
+      "pattern": "goosebumps rose",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Replace with concrete reaction to chill or touch."
+    },
+    {
+      "id": "slop-0074",
+      "pattern": "hair stood on end",
+      "category": "sensory_cliches",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Show vigilance through movement or sound."
+    },
+    {
+      "id": "slop-0075",
+      "pattern": "testament to",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "State the cause-and-effect directly without \"a testament to\"."
+    },
+    {
+      "id": "slop-0076",
+      "pattern": "tapestry of",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Name the actual components instead of calling everything a tapestry."
+    },
+    {
+      "id": "slop-0077",
+      "pattern": "kaleidoscope of",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Name two concrete colors, sounds, or impressions."
+    },
+    {
+      "id": "slop-0078",
+      "pattern": "symphony of",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Describe the actual sounds plainly."
+    },
+    {
+      "id": "slop-0079",
+      "pattern": "cacophony of",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "List two jarring sounds directly."
+    },
+    {
+      "id": "slop-0080",
+      "pattern": "labyrinth of",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Describe the specific layout or confusion."
+    },
+    {
+      "id": "slop-0081",
+      "pattern": "crescendo of",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show the escalation through events, not musical nouns."
+    },
+    {
+      "id": "slop-0082",
+      "pattern": "whirlwind of emotions",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Pick one concrete emotion and show it in action."
+    },
+    {
+      "id": "slop-0083",
+      "pattern": "flood of emotions",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Name the single strongest reaction and ground it."
+    },
+    {
+      "id": "slop-0084",
+      "pattern": "wave of realization",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show the exact thought clicking into place."
+    },
+    {
+      "id": "slop-0085",
+      "pattern": "icy dread",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Show what the character fears will happen next."
+    },
+    {
+      "id": "slop-0086",
+      "pattern": "palpable tension",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Cut the label and let awkward pauses or clipped replies carry tension."
+    },
+    {
+      "id": "slop-0087",
+      "pattern": "unspoken understanding",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "all"
+      ],
+      "replacement": "Show the silent signal (a nod, sliding a key across the table)."
+    },
+    {
+      "id": "slop-0088",
+      "pattern": "unspoken promise",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Show the gesture or eye contact that implies the promise."
+    },
+    {
+      "id": "slop-0089",
+      "pattern": "silent promise",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Ground in concrete behavior."
+    },
+    {
+      "id": "slop-0090",
+      "pattern": "fragile truce",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "fantasy"
+      ],
+      "replacement": "Show the rule both characters are trying not to break."
+    },
+    {
+      "id": "slop-0091",
+      "pattern": "precarious balance",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Describe what is about to tip or fail."
+    },
+    {
+      "id": "slop-0092",
+      "pattern": "delicate dance",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "all"
+      ],
+      "replacement": "Describe the actual back-and-forth maneuver."
+    },
+    {
+      "id": "slop-0093",
+      "pattern": "dangerous game",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Name the concrete stakes of the gamble."
+    },
+    {
+      "id": "slop-0094",
+      "pattern": "playing with fire",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Name the actual consequence they are risking."
+    },
+    {
+      "id": "slop-0095",
+      "pattern": "knife's edge",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Describe the exact failure point directly."
+    },
+    {
+      "id": "slop-0096",
+      "pattern": "razor's edge",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Use a fresh concrete metaphor or plain phrasing."
+    },
+    {
+      "id": "slop-0097",
+      "pattern": "thin veneer",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show the polite habit slipping in real time."
+    },
+    {
+      "id": "slop-0098",
+      "pattern": "carefully constructed mask",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show the polite expression failing through a concrete slip."
+    },
+    {
+      "id": "slop-0099",
+      "pattern": "walls came crashing down",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Show a specific guard dropping through an unguarded line."
+    },
+    {
+      "id": "slop-0100",
+      "pattern": "chink in his armor",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "fantasy"
+      ],
+      "replacement": "Show the specific soft spot through an action."
+    },
+    {
+      "id": "slop-0101",
+      "pattern": "chink in her armor",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "fantasy"
+      ],
+      "replacement": "Show the vulnerability concretely."
+    },
+    {
+      "id": "slop-0102",
+      "pattern": "cracked facade",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show the exact break in composure."
+    },
+    {
+      "id": "slop-0103",
+      "pattern": "mask slipped",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Describe what expression replaced the neutral one."
+    },
+    {
+      "id": "slop-0104",
+      "pattern": "guarded expression",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Describe posture or stillness instead of labeling it guarded."
+    },
+    {
+      "id": "slop-0105",
+      "pattern": "unreadable expression",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Describe the flat stare or neutral mouth directly."
+    },
+    {
+      "id": "slop-0106",
+      "pattern": "inscrutable gaze",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Use plain description of stillness or silence."
+    },
+    {
+      "id": "slop-0107",
+      "pattern": "calculated indifference",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Show them pretending not to care via a concrete distraction."
+    },
+    {
+      "id": "slop-0108",
+      "pattern": "predatory grace",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Describe the stride or economy of movement plainly."
+    },
+    {
+      "id": "slop-0109",
+      "pattern": "lethal grace",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Show skill through a quick, clean physical action."
+    },
+    {
+      "id": "slop-0110",
+      "pattern": "coiled tension",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "romance"
+      ],
+      "replacement": "Show readiness through stance or hand position."
+    },
+    {
+      "id": "slop-0111",
+      "pattern": "tightly wound spring",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Replace spring metaphor with specific posture."
+    },
+    {
+      "id": "slop-0112",
+      "pattern": "caged beast",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Show restlessness through pacing or clipped speech."
+    },
+    {
+      "id": "slop-0113",
+      "pattern": "simmering beneath the surface",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show the leak of emotion directly."
+    },
+    {
+      "id": "slop-0114",
+      "pattern": "barely contained rage",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Show controlled anger through quiet precision."
+    },
+    {
+      "id": "slop-0115",
+      "pattern": "quiet intensity",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "all"
+      ],
+      "replacement": "Demonstrate focus through behavior rather than naming it."
+    },
+    {
+      "id": "slop-0116",
+      "pattern": "raw vulnerability",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Let an honest admission convey vulnerability by itself."
+    },
+    {
+      "id": "slop-0117",
+      "pattern": "aching tenderness",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Show a gentle, specific gesture instead."
+    },
+    {
+      "id": "slop-0118",
+      "pattern": "bittersweet ache",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "cozy"
+      ],
+      "replacement": "Show the memory or detail that hurts and comforts at once."
+    },
+    {
+      "id": "slop-0119",
+      "pattern": "hollow laugh",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Describe the brief sound or failed smile concretely."
+    },
+    {
+      "id": "slop-0120",
+      "pattern": "dry chuckle",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Vary vocal reactions beyond dry chuckles."
+    },
+    {
+      "id": "slop-0121",
+      "pattern": "humorless laugh",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show the sarcastic reaction through the line itself."
+    },
+    {
+      "id": "slop-0122",
+      "pattern": "bitter smile",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Describe the mouth tightening or turning away."
+    },
+    {
+      "id": "slop-0123",
+      "pattern": "wistful smile",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "cozy",
+        "romance"
+      ],
+      "replacement": "Anchor the nostalgia in an object or glance."
+    },
+    {
+      "id": "slop-0124",
+      "pattern": "crooked grin",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "fantasy"
+      ],
+      "replacement": "Avoid repeating the same roguish grin every scene."
+    },
+    {
+      "id": "slop-0125",
+      "pattern": "roguish smirk",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "fantasy"
+      ],
+      "replacement": "Let cocky dialogue show charm without smirking."
+    },
+    {
+      "id": "slop-0126",
+      "pattern": "lazy grin",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Replace with a specific posture or tone cue."
+    },
+    {
+      "id": "slop-0127",
+      "pattern": "wicked grin",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "romance"
+      ],
+      "replacement": "Show mischief through action or words."
+    },
+    {
+      "id": "slop-0128",
+      "pattern": "ghost of a smile",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Describe a brief, ordinary shift in expression."
+    },
+    {
+      "id": "slop-0129",
+      "pattern": "flicker of amusement",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show amusement via a remark or raised brow."
+    },
+    {
+      "id": "slop-0130",
+      "pattern": "flash of vulnerability",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Show the moment of hesitation directly."
+    },
+    {
+      "id": "slop-0131",
+      "pattern": "glint of mischief",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Cut eye-glint narration and show the prank or tease."
+    },
+    {
+      "id": "slop-0132",
+      "pattern": "gleam of triumph",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show victory through action or speech."
+    },
+    {
+      "id": "slop-0133",
+      "pattern": "shadow of doubt",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "State the specific doubt directly."
+    },
+    {
+      "id": "slop-0134",
+      "pattern": "pang of guilt",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show what triggers the guilt instead of labeling a pang."
+    },
+    {
+      "id": "slop-0135",
+      "pattern": "surge of adrenaline",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show sharp focus or hurried movement."
+    },
+    {
+      "id": "slop-0136",
+      "pattern": "rush of warmth",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "cozy"
+      ],
+      "replacement": "Ground affection in a specific reaction."
+    },
+    {
+      "id": "slop-0137",
+      "pattern": "bloom of warmth",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "cozy"
+      ],
+      "replacement": "Use plain phrasing instead of blooming warmth."
+    },
+    {
+      "id": "slop-0138",
+      "pattern": "knot tightened in",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show anxiety through pacing, speech, or hesitation."
+    },
+    {
+      "id": "slop-0139",
+      "pattern": "weight settled on",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Describe fatigue or burden concretely."
+    },
+    {
+      "id": "slop-0140",
+      "pattern": "heavy silence",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show what nobody is willing to say next."
+    },
+    {
+      "id": "slop-0141",
+      "pattern": "pregnant pause",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Describe the beat with a small physical action."
+    },
+    {
+      "id": "slop-0142",
+      "pattern": "beat of silence",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Use sparingly or anchor in movement."
+    },
+    {
+      "id": "slop-0143",
+      "pattern": "everything else faded",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Focus closely on one sensory object instead."
+    },
+    {
+      "id": "slop-0144",
+      "pattern": "magnetic pull",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Show attraction through choices and attention."
+    },
+    {
+      "id": "slop-0145",
+      "pattern": "undeniable pull",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Cut abstract \"pull\" phrasing and show concrete draw."
+    },
+    {
+      "id": "slop-0146",
+      "pattern": "invisible tether",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "fantasy"
+      ],
+      "replacement": "Replace generic tether metaphor with specific shared stakes."
+    },
+    {
+      "id": "slop-0147",
+      "pattern": "thread of fate",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "State the concrete coincidence or choice."
+    },
+    {
+      "id": "slop-0148",
+      "pattern": "crossroads of fate",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Describe the exact decision facing the character."
+    },
+    {
+      "id": "slop-0149",
+      "pattern": "precipice of change",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Name what is actually changing."
+    },
+    {
+      "id": "slop-0150",
+      "pattern": "dawn of a new era",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Show one concrete sign of the new order."
+    },
+    {
+      "id": "slop-0151",
+      "pattern": "echo of the past",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Name the specific memory or artifact."
+    },
+    {
+      "id": "slop-0152",
+      "pattern": "ghosts of the past",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "all"
+      ],
+      "replacement": "Name the actual person, mistake, or event."
+    },
+    {
+      "id": "slop-0153",
+      "pattern": "haunted by memories",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "all"
+      ],
+      "replacement": "Show a single intrusive memory detail."
+    },
+    {
+      "id": "slop-0154",
+      "pattern": "sinister undertone",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "dark"
+      ],
+      "replacement": "Let the unsettling detail speak for itself."
+    },
+    {
+      "id": "slop-0155",
+      "pattern": "ominous silence",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Name what suddenly stopped making noise (crickets, engines)."
+    },
+    {
+      "id": "slop-0156",
+      "pattern": "creeping dread",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "dark"
+      ],
+      "replacement": "Show the threat escalating step by step."
+    },
+    {
+      "id": "slop-0157",
+      "pattern": "cold realization",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "State the realization plainly in character voice."
+    },
+    {
+      "id": "slop-0158",
+      "pattern": "dawning realization",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show the character piecing two clues together."
+    },
+    {
+      "id": "slop-0159",
+      "pattern": "stark contrast",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Place the two contrasting details side by side without announcing the contrast."
+    },
+    {
+      "id": "slop-0160",
+      "pattern": "steely resolve",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "all"
+      ],
+      "replacement": "Show determination through the next hard action taken."
+    },
+    {
+      "id": "slop-0161",
+      "pattern": "unwavering resolve",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "all"
+      ],
+      "replacement": "Cut the label and show refusal to back down."
+    },
+    {
+      "id": "slop-0162",
+      "pattern": "quiet resolve",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show a calm, decisive action instead."
+    },
+    {
+      "id": "slop-0163",
+      "pattern": "iron will",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Show endurance through concrete refusal."
+    },
+    {
+      "id": "slop-0164",
+      "pattern": "beacon of hope",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "cozy"
+      ],
+      "replacement": "Show the specific small thing that keeps them going."
+    },
+    {
+      "id": "slop-0165",
+      "pattern": "crucible of",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Use plain phrasing for the ordeal."
+    },
+    {
+      "id": "slop-0166",
+      "pattern": "symphony of chaos",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Describe two specific chaotic events occurring at once."
+    },
+    {
+      "id": "slop-0167",
+      "pattern": "whisper of wind",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Describe what the wind moves (dry leaves, canvas, hair)."
+    },
+    {
+      "id": "slop-0168",
+      "pattern": "veil of secrecy",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Name who is hiding what and why."
+    },
+    {
+      "id": "slop-0169",
+      "pattern": "shroud of mystery",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Describe what remains unknown plainly."
+    },
+    {
+      "id": "slop-0170",
+      "pattern": "cauldron of emotions",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Pick one concrete emotion and show it."
+    },
+    {
+      "id": "slop-0171",
+      "pattern": "mosaic of",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Name the specific pieces without decorative framing."
+    },
+    {
+      "id": "slop-0172",
+      "pattern": "symphony of shadows",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Replace with literal lighting and shapes."
+    },
+    {
+      "id": "slop-0173",
+      "pattern": "dance of shadows",
+      "category": "purple_prose_phrases",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Describe the actual firelight or streetlight flicker."
+    },
+    {
+      "id": "slop-0174",
+      "pattern": "melancholy beauty",
+      "category": "purple_prose_phrases",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show a specific worn or fading object instead."
+    },
+    {
+      "id": "slop-0175",
+      "pattern": "maybe, just maybe",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Cut the double-maybe hesitation formula and state the hope directly."
+    },
+    {
+      "id": "slop-0176",
+      "pattern": "little did they know",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Avoid omniscient trailer-voice foreshadowing."
+    },
+    {
+      "id": "slop-0177",
+      "pattern": "little did she know",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Let the twist arrive naturally without narrator spoilers."
+    },
+    {
+      "id": "slop-0178",
+      "pattern": "little did he know",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Let the twist arrive naturally without narrator spoilers."
+    },
+    {
+      "id": "slop-0179",
+      "pattern": "for better or worse",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Cut filler idioms and state the actual risk."
+    },
+    {
+      "id": "slop-0180",
+      "pattern": "whether they liked it or not",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Cut and show the lack of choice through circumstance."
+    },
+    {
+      "id": "slop-0181",
+      "pattern": "in that moment",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Often redundant filler; start directly with the action."
+    },
+    {
+      "id": "slop-0182",
+      "pattern": "in the grand scheme",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Use plain character-specific phrasing."
+    },
+    {
+      "id": "slop-0183",
+      "pattern": "truth be told",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Delete conversational essay filler from narrative prose."
+    },
+    {
+      "id": "slop-0184",
+      "pattern": "needless to say",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "If it is needless to say, delete the clause."
+    },
+    {
+      "id": "slop-0185",
+      "pattern": "served as a reminder",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show what the object makes the character remember directly."
+    },
+    {
+      "id": "slop-0186",
+      "pattern": "was a reminder that",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Cut essay-style meta-commentary from fiction scenes."
+    },
+    {
+      "id": "slop-0187",
+      "pattern": "couldn't help but",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Use the direct verb (\"she smiled\" instead of \"she could not help but smile\")."
+    },
+    {
+      "id": "slop-0188",
+      "pattern": "could not help but",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Use the active verb directly."
+    },
+    {
+      "id": "slop-0189",
+      "pattern": "found herself",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Cut distancing filter verbs (\"she paced\" instead of \"she found herself pacing\")."
+    },
+    {
+      "id": "slop-0190",
+      "pattern": "found himself",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Cut distancing filter verbs and use the direct action."
+    },
+    {
+      "id": "slop-0191",
+      "pattern": "before he knew it",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Transition directly into the next concrete beat."
+    },
+    {
+      "id": "slop-0192",
+      "pattern": "before she knew it",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Transition directly into the next concrete beat."
+    },
+    {
+      "id": "slop-0193",
+      "pattern": "without missing a beat",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show the quick reply immediately without announcing the timing."
+    },
+    {
+      "id": "slop-0194",
+      "pattern": "without a second thought",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show the impulsive action directly."
+    },
+    {
+      "id": "slop-0195",
+      "pattern": "if only for a moment",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Cut melodramatic temporal hedging."
+    },
+    {
+      "id": "slop-0196",
+      "pattern": "for a fleeting moment",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Trim decorative time qualifiers."
+    },
+    {
+      "id": "slop-0197",
+      "pattern": "after what felt like an eternity",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Anchor the wait with a real sensory beat."
+    },
+    {
+      "id": "slop-0198",
+      "pattern": "wasn't just",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Watch for the LLM \"not just X, it was Y\" antithesis crutch."
+    },
+    {
+      "id": "slop-0199",
+      "pattern": "not just a",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Avoid overusing \"it was not just X, it was Y\" rhetorical reversals."
+    },
+    {
+      "id": "slop-0200",
+      "pattern": "more than just",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "State what it actually is directly."
+    },
+    {
+      "id": "slop-0201",
+      "pattern": "a mix of",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Pick the dominant trait instead of hedging with emotion blends."
+    },
+    {
+      "id": "slop-0202",
+      "pattern": "a blend of",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Name one concrete quality clearly."
+    },
+    {
+      "id": "slop-0203",
+      "pattern": "a cocktail of",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Avoid mixing emotions like drinks."
+    },
+    {
+      "id": "slop-0204",
+      "pattern": "somewhere between",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Commit to one vivid word rather than splitting the difference."
+    },
+    {
+      "id": "slop-0205",
+      "pattern": "something shifted",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Describe the exact physical or verbal change that happened."
+    },
+    {
+      "id": "slop-0206",
+      "pattern": "something snapped",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "romance"
+      ],
+      "replacement": "Show the exact decision or outburst instead."
+    },
+    {
+      "id": "slop-0207",
+      "pattern": "something unspoken",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "all"
+      ],
+      "replacement": "Name or imply the specific secret."
+    },
+    {
+      "id": "slop-0208",
+      "pattern": "something darker",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "romance"
+      ],
+      "replacement": "Show the dark detail directly instead of gesturing at it."
+    },
+    {
+      "id": "slop-0209",
+      "pattern": "something primal",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Replace vague primal labels with concrete behavior."
+    },
+    {
+      "id": "slop-0210",
+      "pattern": "the air between them",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Describe posture, distance, or dialogue instead of narrating air."
+    },
+    {
+      "id": "slop-0211",
+      "pattern": "the space between them",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Show movement across the room instead of abstract space."
+    },
+    {
+      "id": "slop-0212",
+      "pattern": "the weight of his gaze",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Describe how the character reacts to being watched."
+    },
+    {
+      "id": "slop-0213",
+      "pattern": "the weight of her words",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show the consequence of the line through silence or reply."
+    },
+    {
+      "id": "slop-0214",
+      "pattern": "the weight of the silence",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Cut abstract \"weight of\" framing."
+    },
+    {
+      "id": "slop-0215",
+      "pattern": "the barest hint of",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Commit to a visible detail or cut it."
+    },
+    {
+      "id": "slop-0216",
+      "pattern": "the faintest trace of",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Use a clean, direct noun without \"faintest trace of\"."
+    },
+    {
+      "id": "slop-0217",
+      "pattern": "almost imperceptibly",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "If it is visible to the POV character, describe it plainly."
+    },
+    {
+      "id": "slop-0218",
+      "pattern": "barely perceptible",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Describe the small motion cleanly."
+    },
+    {
+      "id": "slop-0219",
+      "pattern": "ever so slightly",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Delete filler intensifier before small motions."
+    },
+    {
+      "id": "slop-0220",
+      "pattern": "involuntarily",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Let the reflex verb show it is involuntary (flinched, blinked)."
+    },
+    {
+      "id": "slop-0221",
+      "pattern": "instinctively",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show the quick reaction through pacing rather than an adverb."
+    },
+    {
+      "id": "slop-0222",
+      "pattern": "unconsciously",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show the habit directly without narrating unconsciousness."
+    },
+    {
+      "id": "slop-0223",
+      "pattern": "reflexively",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Use a sharper verb instead of an -ly adverb."
+    },
+    {
+      "id": "slop-0224",
+      "pattern": "methodically",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show two orderly steps instead of labeling them methodical."
+    },
+    {
+      "id": "slop-0225",
+      "pattern": "meticulously",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show one precise detail of the work instead."
+    },
+    {
+      "id": "slop-0226",
+      "pattern": "effortlessly",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show ease through casual posture or speed."
+    },
+    {
+      "id": "slop-0227",
+      "pattern": "seamlessly",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Classic AI marketing/prose filler; describe the actual transition."
+    },
+    {
+      "id": "slop-0228",
+      "pattern": "relentlessly",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show persistence across beats instead of naming it."
+    },
+    {
+      "id": "slop-0229",
+      "pattern": "unapologetically",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show bluntness directly through dialogue or choice."
+    },
+    {
+      "id": "slop-0230",
+      "pattern": "undeniably",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Cut narrator reassurance adverbs."
+    },
+    {
+      "id": "slop-0231",
+      "pattern": "unmistakably",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show the clear cue without asserting it is unmistakable."
+    },
+    {
+      "id": "slop-0232",
+      "pattern": "inescapably",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show why escape is blocked directly."
+    },
+    {
+      "id": "slop-0233",
+      "pattern": "quintessential",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Replace academic essay adjectives with concrete description."
+    },
+    {
+      "id": "slop-0234",
+      "pattern": "ethereal",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Describe exact light, fabric, or posture instead."
+    },
+    {
+      "id": "slop-0235",
+      "pattern": "enigmatic",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show mysterious behavior rather than labeling someone enigmatic."
+    },
+    {
+      "id": "slop-0236",
+      "pattern": "mercurial",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show sudden mood swings through dialogue."
+    },
+    {
+      "id": "slop-0237",
+      "pattern": "labyrinthine",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Describe twists, narrow halls, or dead ends plainly."
+    },
+    {
+      "id": "slop-0238",
+      "pattern": "visceral",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "all"
+      ],
+      "replacement": "Describe the actual bodily sensation instead of calling it visceral."
+    },
+    {
+      "id": "slop-0239",
+      "pattern": "tangible",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Cut abstract \"tangible\" labels before nouns like fear or heat."
+    },
+    {
+      "id": "slop-0240",
+      "pattern": "palpable",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show the room reacting instead of calling an emotion palpable."
+    },
+    {
+      "id": "slop-0241",
+      "pattern": "intoxicating",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Use a specific sensory detail instead of generic intoxication."
+    },
+    {
+      "id": "slop-0242",
+      "pattern": "suffocating",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "romance"
+      ],
+      "replacement": "Describe tight space, heat, or pressure concretely."
+    },
+    {
+      "id": "slop-0243",
+      "pattern": "searing",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Use sparingly; vary heat and pain verbs."
+    },
+    {
+      "id": "slop-0244",
+      "pattern": "delve into",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Classic LLM essay verb; use \"open\", \"ask\", \"check\", or \"search\"."
+    },
+    {
+      "id": "slop-0245",
+      "pattern": "nuanced",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Academic LLM tell; show complexity directly in character motives."
+    },
+    {
+      "id": "slop-0246",
+      "pattern": "multifaceted",
+      "category": "structural_tells",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show contrasting traits through scenes instead."
+    },
+    {
+      "id": "slop-0247",
+      "pattern": "underscore",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Replace essay verbs in fiction narration."
+    },
+    {
+      "id": "slop-0248",
+      "pattern": "resonate with",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "State plainly why a remark hits home."
+    },
+    {
+      "id": "slop-0249",
+      "pattern": "at the end of the day",
+      "category": "structural_tells",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Cut corporate/essay filler from character prose."
+    },
+    {
+      "id": "slop-0250",
+      "pattern": "well, well, well",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Open the confrontation with character-specific dialogue instead."
+    },
+    {
+      "id": "slop-0251",
+      "pattern": "look what the cat dragged in",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Write an original greeting tailored to the setting."
+    },
+    {
+      "id": "slop-0252",
+      "pattern": "careful what you wish for",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "romance"
+      ],
+      "replacement": "State a specific consequence tied to the plot."
+    },
+    {
+      "id": "slop-0253",
+      "pattern": "you're playing a dangerous game",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Name the exact rule or rival being provoked."
+    },
+    {
+      "id": "slop-0254",
+      "pattern": "you have no idea",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Replace vague threat with a concrete hint or fact."
+    },
+    {
+      "id": "slop-0255",
+      "pattern": "you shouldn't be here",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Specify why this room or hour is off-limits."
+    },
+    {
+      "id": "slop-0256",
+      "pattern": "you're not like the others",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Show one specific thing the character noticed instead."
+    },
+    {
+      "id": "slop-0257",
+      "pattern": "is that a threat or a promise",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Cut stock witty-banter comeback and write an in-world retort."
+    },
+    {
+      "id": "slop-0258",
+      "pattern": "tell me to stop",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Keep dialogue natural to the character rather than scripted RP prompts."
+    },
+    {
+      "id": "slop-0259",
+      "pattern": "don't look away",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Vary dominance cues beyond gaze commands."
+    },
+    {
+      "id": "slop-0260",
+      "pattern": "say my name",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Avoid stock RP intimacy scripts unless character-earned."
+    },
+    {
+      "id": "slop-0261",
+      "pattern": "little bird",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Drop stock dark-romance pet names for a setting-specific nickname."
+    },
+    {
+      "id": "slop-0262",
+      "pattern": "little mouse",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Use an earned personal nickname or their actual name."
+    },
+    {
+      "id": "slop-0263",
+      "pattern": "troublemaker",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Replace generic teasing nickname with a specific callback."
+    },
+    {
+      "id": "slop-0264",
+      "pattern": "feisty",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Never label a stubborn character \"feisty\"; show their argument."
+    },
+    {
+      "id": "slop-0265",
+      "pattern": "how delightfully",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Cut theatrical villain filler."
+    },
+    {
+      "id": "slop-0266",
+      "pattern": "how intriguing",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show curiosity through a specific follow-up question."
+    },
+    {
+      "id": "slop-0267",
+      "pattern": "fascinating",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Replace single-word AI filler reactions with real engagement."
+    },
+    {
+      "id": "slop-0268",
+      "pattern": "with a raised eyebrow",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Vary reaction beats beyond raised eyebrows."
+    },
+    {
+      "id": "slop-0269",
+      "pattern": "arched a brow",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Cut repetitive eyebrow choreography."
+    },
+    {
+      "id": "slop-0270",
+      "pattern": "cocked his head",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Use varied body language instead of repeating head tilts."
+    },
+    {
+      "id": "slop-0271",
+      "pattern": "tilted her head",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Avoid the default AI puppy-tilt beat every few turns."
+    },
+    {
+      "id": "slop-0272",
+      "pattern": "tilted his head",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Replace with a distinct physical gesture."
+    },
+    {
+      "id": "slop-0273",
+      "pattern": "stepped into his space",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Describe exact movement and distance in the room."
+    },
+    {
+      "id": "slop-0274",
+      "pattern": "closed the distance",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "State how many steps they took or what they reached for."
+    },
+    {
+      "id": "slop-0275",
+      "pattern": "crowded her against",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Vary blocking instead of repeating wall-pin tropes."
+    },
+    {
+      "id": "slop-0276",
+      "pattern": "invaded her personal space",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Describe exact physical distance instead of clinical phrasing."
+    },
+    {
+      "id": "slop-0277",
+      "pattern": "tucked a stray lock",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Swap default hair-tuck beat for a scene-specific gesture."
+    },
+    {
+      "id": "slop-0278",
+      "pattern": "brushed a strand of hair",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Use a gesture grounded in what their hands are actually doing."
+    },
+    {
+      "id": "slop-0279",
+      "pattern": "cupped her chin",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Vary touch beyond chin-cupping and jawline-tracing."
+    },
+    {
+      "id": "slop-0280",
+      "pattern": "tilted her chin up",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Avoid repeating stock romance-bot touch scripts."
+    },
+    {
+      "id": "slop-0281",
+      "pattern": "traced her jawline",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Use fresh, natural physical choreography."
+    },
+    {
+      "id": "slop-0282",
+      "pattern": "rested his forehead against",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Save forehead presses for peak emotional turns rather than every scene."
+    },
+    {
+      "id": "slop-0283",
+      "pattern": "pressed his forehead against",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Vary quiet affection cues."
+    },
+    {
+      "id": "slop-0284",
+      "pattern": "murmured against her skin",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Use plain dialogue and grounded placement."
+    },
+    {
+      "id": "slop-0285",
+      "pattern": "breathed against her neck",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Avoid stock neck-breath repetition."
+    },
+    {
+      "id": "slop-0286",
+      "pattern": "smirked darkly",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Cut adverb-modified smirks completely."
+    },
+    {
+      "id": "slop-0287",
+      "pattern": "smirked",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "LLMs overuse \"smirked\" heavily; vary expressions."
+    },
+    {
+      "id": "slop-0288",
+      "pattern": "purred softly",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Use ordinary speech verbs unless the character is literally a cat."
+    },
+    {
+      "id": "slop-0289",
+      "pattern": "growled softly",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Replace animal vocalizations with human cadence or volume."
+    },
+    {
+      "id": "slop-0290",
+      "pattern": "hissed softly",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Use plain dialogue tags when no literal hiss occurs."
+    },
+    {
+      "id": "slop-0291",
+      "pattern": "chuckled darkly",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "romance"
+      ],
+      "replacement": "Cut theatrical villain laugh adverbs."
+    },
+    {
+      "id": "slop-0292",
+      "pattern": "voice dropped an octave",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "State simply that they spoke lower or quieter."
+    },
+    {
+      "id": "slop-0293",
+      "pattern": "sardonic smile",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Show dry sarcasm through the actual line, not a tag."
+    },
+    {
+      "id": "slop-0294",
+      "pattern": "dry, sarcastic",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Break the default LLM dry-sarcastic sidekick mold with distinct humor."
+    },
+    {
+      "id": "slop-0295",
+      "pattern": "deadpan tone",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Let flat wording carry deadpan timing without announcing it."
+    },
+    {
+      "id": "slop-0296",
+      "pattern": "a beat passed",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Fill pauses with concrete environmental action."
+    },
+    {
+      "id": "slop-0297",
+      "pattern": "leaned against the doorframe",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Place characters naturally in the room rather than lounging in every doorway."
+    },
+    {
+      "id": "slop-0298",
+      "pattern": "crossed his arms over his chest",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Simply write \"crossed his arms\" or use a sharper action."
+    },
+    {
+      "id": "slop-0299",
+      "pattern": "let out a low whistle",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Use character-specific surprise cues."
+    },
+    {
+      "id": "slop-0300",
+      "pattern": "run a hand through his hair",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Vary nervous habits across characters."
+    },
+    {
+      "id": "slop-0301",
+      "pattern": "ran a hand through his hair",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Avoid defaulting every male character to hair-ruffling."
+    },
+    {
+      "id": "slop-0302",
+      "pattern": "bit her lower lip",
+      "category": "rp_dialogue_tics",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Replace stock lip-biting nervousness with distinct character habits."
+    },
+    {
+      "id": "slop-0303",
+      "pattern": "chewed on her lip",
+      "category": "rp_dialogue_tics",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Vary tension tics beyond lip-biting."
+    },
+    {
+      "id": "slop-0304",
+      "pattern": "Elara",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Top #1 LLM default fantasy/sci-fi heroine name; pick a grounded culture-specific name."
+    },
+    {
+      "id": "slop-0305",
+      "pattern": "Lyra",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "all"
+      ],
+      "replacement": "Heavy LLM default name; choose an ordinary or regionally rooted name."
+    },
+    {
+      "id": "slop-0306",
+      "pattern": "Aria",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Frequent LLM default female lead name."
+    },
+    {
+      "id": "slop-0307",
+      "pattern": "Seraphina",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Heavily overused LLM noble/fantasy name."
+    },
+    {
+      "id": "slop-0308",
+      "pattern": "Aurelia",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Frequent LLM default fantasy name."
+    },
+    {
+      "id": "slop-0309",
+      "pattern": "Isolde",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Common AI medieval romance default."
+    },
+    {
+      "id": "slop-0310",
+      "pattern": "Astrid",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Frequent AI Nordic-flavored default."
+    },
+    {
+      "id": "slop-0311",
+      "pattern": "Freya",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Common LLM fantasy default."
+    },
+    {
+      "id": "slop-0312",
+      "pattern": "Celeste",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "romance",
+        "fantasy"
+      ],
+      "replacement": "Frequent AI celestial name pick."
+    },
+    {
+      "id": "slop-0313",
+      "pattern": "Selene",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Overused LLM moon/magic heroine name."
+    },
+    {
+      "id": "slop-0314",
+      "pattern": "Selena",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Common AI default name."
+    },
+    {
+      "id": "slop-0315",
+      "pattern": "Lilith",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Default LLM dark-fantasy/villainess name."
+    },
+    {
+      "id": "slop-0316",
+      "pattern": "Nyx",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Top LLM edgy/shadow character name."
+    },
+    {
+      "id": "slop-0317",
+      "pattern": "Nova",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Overused LLM sci-fi/cyberpunk default."
+    },
+    {
+      "id": "slop-0318",
+      "pattern": "Aurora",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Frequent AI default lead name."
+    },
+    {
+      "id": "slop-0319",
+      "pattern": "Raven",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Stock gothic RP default name."
+    },
+    {
+      "id": "slop-0320",
+      "pattern": "Rowan",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Heavily repeated LLM unisex fantasy name."
+    },
+    {
+      "id": "slop-0321",
+      "pattern": "Maeve",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Frequent Romantasy/LLM name pick."
+    },
+    {
+      "id": "slop-0322",
+      "pattern": "Wren",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "cozy"
+      ],
+      "replacement": "Popular LLM cozy/fantasy default."
+    },
+    {
+      "id": "slop-0323",
+      "pattern": "Briar",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Frequent LLM fairy-tale name."
+    },
+    {
+      "id": "slop-0324",
+      "pattern": "Ember",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Overused LLM fire/elemental name."
+    },
+    {
+      "id": "slop-0325",
+      "pattern": "Evelyn",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Frequent LLM contemporary/historical female default."
+    },
+    {
+      "id": "slop-0326",
+      "pattern": "Clara",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Frequent LLM default protagonist name."
+    },
+    {
+      "id": "slop-0327",
+      "pattern": "Elena",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "High-frequency LLM romance default name."
+    },
+    {
+      "id": "slop-0328",
+      "pattern": "Mira",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "all"
+      ],
+      "replacement": "Common LLM short fantasy name."
+    },
+    {
+      "id": "slop-0329",
+      "pattern": "Kira",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Frequent LLM action/sci-fi default."
+    },
+    {
+      "id": "slop-0330",
+      "pattern": "Zara",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Frequent LLM default name."
+    },
+    {
+      "id": "slop-0331",
+      "pattern": "Vesper",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Signature LLM noir/gothic name."
+    },
+    {
+      "id": "slop-0332",
+      "pattern": "Sienna",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "Frequent LLM contemporary romance default."
+    },
+    {
+      "id": "slop-0333",
+      "pattern": "Evangeline",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "romance",
+        "fantasy"
+      ],
+      "replacement": "Common LLM gothic romance name."
+    },
+    {
+      "id": "slop-0334",
+      "pattern": "Alaric",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Top LLM default brooding fantasy male name."
+    },
+    {
+      "id": "slop-0335",
+      "pattern": "Kael",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Top LLM fantasy rogue/warrior name."
+    },
+    {
+      "id": "slop-0336",
+      "pattern": "Kaelen",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Frequent LLM variant of Kael."
+    },
+    {
+      "id": "slop-0337",
+      "pattern": "Caelum",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Common LLM pseudo-Latin fantasy name."
+    },
+    {
+      "id": "slop-0338",
+      "pattern": "Dorian",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "romance"
+      ],
+      "replacement": "Heavily overused LLM aristocratic/dark RP name."
+    },
+    {
+      "id": "slop-0339",
+      "pattern": "Julian",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "romance",
+        "all"
+      ],
+      "replacement": "High-frequency LLM male lead default."
+    },
+    {
+      "id": "slop-0340",
+      "pattern": "Marcus",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Top LLM default male mentor/rival/detective name."
+    },
+    {
+      "id": "slop-0341",
+      "pattern": "Viktor",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Frequent LLM cold/ruthless male default."
+    },
+    {
+      "id": "slop-0342",
+      "pattern": "Lucas",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "High-frequency LLM contemporary male default."
+    },
+    {
+      "id": "slop-0343",
+      "pattern": "Liam",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "romance"
+      ],
+      "replacement": "High-frequency LLM romance default."
+    },
+    {
+      "id": "slop-0344",
+      "pattern": "Ethan",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Frequent LLM contemporary male default."
+    },
+    {
+      "id": "slop-0345",
+      "pattern": "Adrian",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Common LLM billionaire/vampire lead name."
+    },
+    {
+      "id": "slop-0346",
+      "pattern": "Damien",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "romance"
+      ],
+      "replacement": "Stock LLM dark-romance male lead."
+    },
+    {
+      "id": "slop-0347",
+      "pattern": "Damian",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "romance"
+      ],
+      "replacement": "Common LLM brooding lead variant."
+    },
+    {
+      "id": "slop-0348",
+      "pattern": "Sebastian",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Frequent LLM noble/butler/billionaire default."
+    },
+    {
+      "id": "slop-0349",
+      "pattern": "Lucien",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Top LLM fae/vampire/aristocrat default."
+    },
+    {
+      "id": "slop-0350",
+      "pattern": "Lucian",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Top LLM brooding male variant."
+    },
+    {
+      "id": "slop-0351",
+      "pattern": "Cassian",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Heavily overused romantasy/LLM name."
+    },
+    {
+      "id": "slop-0352",
+      "pattern": "Silas",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Top LLM mysterious/antagonist male name."
+    },
+    {
+      "id": "slop-0353",
+      "pattern": "Elias",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Top LLM default detective/scholar/protagonist name."
+    },
+    {
+      "id": "slop-0354",
+      "pattern": "Ezra",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Frequent LLM artsy/brooding male default."
+    },
+    {
+      "id": "slop-0355",
+      "pattern": "Gideon",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Common LLM knight/necromancer default."
+    },
+    {
+      "id": "slop-0356",
+      "pattern": "Ronan",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Frequent LLM warrior/mercenary default."
+    },
+    {
+      "id": "slop-0357",
+      "pattern": "Soren",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Heavily repeated LLM stoic male lead name."
+    },
+    {
+      "id": "slop-0358",
+      "pattern": "Torin",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Common LLM fantasy companion default."
+    },
+    {
+      "id": "slop-0359",
+      "pattern": "Alistair",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Frequent LLM eccentric/noble male default."
+    },
+    {
+      "id": "slop-0360",
+      "pattern": "Nikolai",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "romance"
+      ],
+      "replacement": "Frequent LLM mafia/morally-gray default."
+    },
+    {
+      "id": "slop-0361",
+      "pattern": "Dante",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "romance"
+      ],
+      "replacement": "Stock LLM mafia/dark-romance male name."
+    },
+    {
+      "id": "slop-0362",
+      "pattern": "Matteo",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Common LLM romance default."
+    },
+    {
+      "id": "slop-0363",
+      "pattern": "Malachi",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Frequent LLM dark-fantasy default."
+    },
+    {
+      "id": "slop-0364",
+      "pattern": "Orion",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "all"
+      ],
+      "replacement": "Overused LLM celestial/sci-fi male name."
+    },
+    {
+      "id": "slop-0365",
+      "pattern": "Rhys",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Heavily repeated romantasy default."
+    },
+    {
+      "id": "slop-0366",
+      "pattern": "Xander",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Common LLM cocky-rival default."
+    },
+    {
+      "id": "slop-0367",
+      "pattern": "Zane",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "romance"
+      ],
+      "replacement": "Stock edgy RP default name."
+    },
+    {
+      "id": "slop-0368",
+      "pattern": "Zephyr",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Classic AI-generated fantasy name."
+    },
+    {
+      "id": "slop-0369",
+      "pattern": "Caspian",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Common LLM royal lead name."
+    },
+    {
+      "id": "slop-0370",
+      "pattern": "Theron",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Frequent LLM advisor/general default."
+    },
+    {
+      "id": "slop-0371",
+      "pattern": "Bastian",
+      "category": "overused_first_names",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Common LLM noble male default."
+    },
+    {
+      "id": "slop-0372",
+      "pattern": "Corvus",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Overused LLM crow/shadow male name."
+    },
+    {
+      "id": "slop-0373",
+      "pattern": "Valerian",
+      "category": "overused_first_names",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Frequent LLM high-fantasy male default."
+    },
+    {
+      "id": "slop-0374",
+      "pattern": "Vance",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Notorious #1 LLM default surname (\"Vance is the ghost in the machine\")."
+    },
+    {
+      "id": "slop-0375",
+      "pattern": "Thorne",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Top-3 LLM default surname across fantasy, noir, and romance."
+    },
+    {
+      "id": "slop-0376",
+      "pattern": "Blackwood",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Signature LLM gothic/aristocratic surname and manor name."
+    },
+    {
+      "id": "slop-0377",
+      "pattern": "Sterling",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "romance",
+        "all"
+      ],
+      "replacement": "Overused LLM wealthy/billionaire surname."
+    },
+    {
+      "id": "slop-0378",
+      "pattern": "Mercer",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "all"
+      ],
+      "replacement": "Top LLM corporate/detective/assassin surname."
+    },
+    {
+      "id": "slop-0379",
+      "pattern": "Ashford",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Frequent LLM British/manor surname."
+    },
+    {
+      "id": "slop-0380",
+      "pattern": "Hawthorne",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Heavily repeated LLM surname and town name."
+    },
+    {
+      "id": "slop-0381",
+      "pattern": "Voss",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "all"
+      ],
+      "replacement": "Top LLM sci-fi/corporate villain surname."
+    },
+    {
+      "id": "slop-0382",
+      "pattern": "Vane",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Frequent LLM cunning-antagonist surname."
+    },
+    {
+      "id": "slop-0383",
+      "pattern": "Ravenscroft",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Classic LLM gothic estate/family name."
+    },
+    {
+      "id": "slop-0384",
+      "pattern": "Ravenswood",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Overused LLM haunted town/manor name."
+    },
+    {
+      "id": "slop-0385",
+      "pattern": "Nightshade",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Stock LLM assassin/alchemy surname or tavern name."
+    },
+    {
+      "id": "slop-0386",
+      "pattern": "Shadowmere",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Default LLM dark-fantasy city/kingdom name."
+    },
+    {
+      "id": "slop-0387",
+      "pattern": "Ironwood",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Common LLM fantasy keep/surname."
+    },
+    {
+      "id": "slop-0388",
+      "pattern": "Silverthorne",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Classic LLM compound fantasy surname."
+    },
+    {
+      "id": "slop-0389",
+      "pattern": "Winterbourne",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "romance"
+      ],
+      "replacement": "Common LLM aristocratic surname."
+    },
+    {
+      "id": "slop-0390",
+      "pattern": "Everhart",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "romance",
+        "fantasy"
+      ],
+      "replacement": "Frequent LLM romance surname."
+    },
+    {
+      "id": "slop-0391",
+      "pattern": "Lockhart",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "romance",
+        "fantasy"
+      ],
+      "replacement": "Common LLM dashing-rogue surname."
+    },
+    {
+      "id": "slop-0392",
+      "pattern": "Caldwell",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Frequent LLM detective/corporate surname."
+    },
+    {
+      "id": "slop-0393",
+      "pattern": "Holloway",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Common LLM mystery/noir surname."
+    },
+    {
+      "id": "slop-0394",
+      "pattern": "Beaumont",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "romance",
+        "all"
+      ],
+      "replacement": "Frequent LLM wealthy/French-coded surname."
+    },
+    {
+      "id": "slop-0395",
+      "pattern": "Lancaster",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "romance",
+        "all"
+      ],
+      "replacement": "Common LLM billionaire/noble surname."
+    },
+    {
+      "id": "slop-0396",
+      "pattern": "Whitmore",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Frequent LLM old-money surname."
+    },
+    {
+      "id": "slop-0397",
+      "pattern": "Harrington",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Common LLM corporate/historical surname."
+    },
+    {
+      "id": "slop-0398",
+      "pattern": "Sinclair",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Top LLM billionaire/vampire/noir surname."
+    },
+    {
+      "id": "slop-0399",
+      "pattern": "Montgomery",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "romance",
+        "all"
+      ],
+      "replacement": "Frequent LLM wealthy family default."
+    },
+    {
+      "id": "slop-0400",
+      "pattern": "Kensington",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "romance",
+        "all"
+      ],
+      "replacement": "Common LLM upscale surname/district."
+    },
+    {
+      "id": "slop-0401",
+      "pattern": "Moreau",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "all"
+      ],
+      "replacement": "Frequent LLM mysterious/French surname."
+    },
+    {
+      "id": "slop-0402",
+      "pattern": "Grayson",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "romance",
+        "all"
+      ],
+      "replacement": "Common LLM contemporary lead surname."
+    },
+    {
+      "id": "slop-0403",
+      "pattern": "Cross",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "all"
+      ],
+      "replacement": "Frequent LLM edgy/detective surname."
+    },
+    {
+      "id": "slop-0404",
+      "pattern": "Frost",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Common LLM icy/stoic surname."
+    },
+    {
+      "id": "slop-0405",
+      "pattern": "Valen",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Frequent LLM sci-fi/fantasy surname."
+    },
+    {
+      "id": "slop-0406",
+      "pattern": "Solis",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Common LLM sun/celestial surname."
+    },
+    {
+      "id": "slop-0407",
+      "pattern": "Nocturne",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "dark",
+        "fantasy"
+      ],
+      "replacement": "Stock LLM gothic surname or club name."
+    },
+    {
+      "id": "slop-0408",
+      "pattern": "Oakhaven",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "cozy"
+      ],
+      "replacement": "Top #1 LLM default cozy village/town name."
+    },
+    {
+      "id": "slop-0409",
+      "pattern": "Eldoria",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Top #1 LLM default high-fantasy kingdom name."
+    },
+    {
+      "id": "slop-0410",
+      "pattern": "Aethelgard",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Signature LLM Nordic/medieval realm name."
+    },
+    {
+      "id": "slop-0411",
+      "pattern": "Valoria",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Heavily overused LLM fantasy empire name."
+    },
+    {
+      "id": "slop-0412",
+      "pattern": "Veridia",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Frequent LLM verdant kingdom/city name."
+    },
+    {
+      "id": "slop-0413",
+      "pattern": "Aetheria",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Classic LLM magical realm default."
+    },
+    {
+      "id": "slop-0414",
+      "pattern": "Arcanum",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Common LLM magic guild/academy name."
+    },
+    {
+      "id": "slop-0415",
+      "pattern": "Whispering Woods",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Top LLM default enchanted forest name."
+    },
+    {
+      "id": "slop-0416",
+      "pattern": "Whispering Pines",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "cozy",
+        "dark"
+      ],
+      "replacement": "Default LLM small-town/forest name."
+    },
+    {
+      "id": "slop-0417",
+      "pattern": "Obsidian Spire",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Classic LLM villain tower name."
+    },
+    {
+      "id": "slop-0418",
+      "pattern": "Crimson Keep",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Overused LLM fortress name."
+    },
+    {
+      "id": "slop-0419",
+      "pattern": "Shattered Isles",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Frequent LLM archipelago default."
+    },
+    {
+      "id": "slop-0420",
+      "pattern": "Silver Citadel",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Common LLM capital city default."
+    },
+    {
+      "id": "slop-0421",
+      "pattern": "Ashen Wastes",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Stock LLM wasteland name."
+    },
+    {
+      "id": "slop-0422",
+      "pattern": "Neon District",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "dark",
+        "all"
+      ],
+      "replacement": "Default LLM cyberpunk neighborhood name."
+    },
+    {
+      "id": "slop-0423",
+      "pattern": "Sector 7",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "all"
+      ],
+      "replacement": "Top LLM sci-fi/dystopian zone default."
+    },
+    {
+      "id": "slop-0424",
+      "pattern": "Velvet Lounge",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Frequent LLM noir/mafia bar name."
+    },
+    {
+      "id": "slop-0425",
+      "pattern": "The Rusty Anchor",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Top LLM default harbor tavern name."
+    },
+    {
+      "id": "slop-0426",
+      "pattern": "The Gilded Cage",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "romance",
+        "dark"
+      ],
+      "replacement": "Overused LLM club/metaphor title."
+    },
+    {
+      "id": "slop-0427",
+      "pattern": "Starfall Academy",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": false,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Stock LLM magic-school name."
+    },
+    {
+      "id": "slop-0428",
+      "pattern": "Willow Creek",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": false,
+      "genres": [
+        "cozy",
+        "romance"
+      ],
+      "replacement": "Frequent LLM small-town romance setting."
+    },
+    {
+      "id": "slop-0429",
+      "pattern": "Pinecrest",
+      "category": "overused_surnames_and_places",
+      "severity": 2,
+      "caseSensitive": true,
+      "genres": [
+        "cozy",
+        "all"
+      ],
+      "replacement": "Common LLM generic small town."
+    },
+    {
+      "id": "slop-0430",
+      "pattern": "Cinderfell",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Signature LLM compound fantasy ruin name."
+    },
+    {
+      "id": "slop-0431",
+      "pattern": "Drakemoor",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Stock LLM grimdark province name."
+    },
+    {
+      "id": "slop-0432",
+      "pattern": "Luminaria",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy"
+      ],
+      "replacement": "Common LLM glowing/magical city default."
+    },
+    {
+      "id": "slop-0433",
+      "pattern": "Ebonhold",
+      "category": "overused_surnames_and_places",
+      "severity": 3,
+      "caseSensitive": true,
+      "genres": [
+        "fantasy",
+        "dark"
+      ],
+      "replacement": "Classic LLM dark fortress default."
+    }
+  ]
+}

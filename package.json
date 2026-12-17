@@ -1,0 +1,41 @@
+{
+  "name": "@ouba-studio/ouba-ai-slop-lexicon",
+  "version": "1.0.0",
+  "description": "Community-extensible MIT JSON lexicon & CLI scanner of 400+ overused LLM fiction cliches, purple-prose tells, and RP character names ('Elara', 'Vance', 'ozone', 'shiver down spine').",
+  "type": "module",
+  "license": "MIT",
+  "author": "Ouba Studio <team@ouba.art>",
+  "homepage": "https://www.ouba.art/tools/ai-slop-checker",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ouba-studio/ouba-ai-slop-lexicon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ouba-studio/ouba-ai-slop-lexicon/issues"
+  },
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./scanner": "./src/scanner.mjs",
+    "./lexicon": "./data/lexicon.json"
+  },
+  "bin": {
+    "ouba-ai-slop-lexicon": "./bin/ouba-ai-slop-lexicon.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "ai-writing",
+    "creative-writing",
+    "llm-slop",
+    "ai-roleplay",
+    "interactive-fiction",
+    "dataset",
+    "nlp",
+    "nodejs"
+  ]
+}
